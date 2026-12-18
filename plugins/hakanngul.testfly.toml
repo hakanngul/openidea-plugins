@@ -2,6 +2,6 @@ repository = "https://github.com/hakanngul/openidea-testfly"
 suggest = ["testfly.yml", "pom.xml", "build.gradle", "build.gradle.kts"]
 
 [[versions]]
-version = "0.1.1"
-package = "https://github.com/hakanngul/openidea-testfly/releases/download/v0.1.1/hakanngul.testfly-0.1.1.oiplugin"
-sha256 = "4d09779f311f0b5f0d806ec370ac6496ef68a66edb370d4b13b4f6f85a54c8d6"
+version = "0.1.2"
+package = "https://github.com/hakanngul/openidea-testfly/releases/download/v0.1.2/hakanngul.testfly-0.1.2.oiplugin"
+sha256 = "3e1b1ef04048650af0a20793f62704a0dc254121902e07d1a903dc5a7ba02e4e"
