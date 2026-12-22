@@ -1,0 +1,7 @@
+repository = "https://github.com/hakanngul/openidea-playwright-bdd"
+suggest = ["playwright.config.ts", "playwright.config.js", "playwright.config.mjs"]
+
+[[versions]]
+version = "0.1.0"
+package = "https://github.com/hakanngul/openidea-playwright-bdd/releases/download/v0.1.0/hakanngul.playwright-bdd-0.1.0.oiplugin"
+sha256 = "c1368132be4e11e0880e9e966659f0d72fccc6b8e96a2d6febb5610c39b09494"
